@@ -31,8 +31,8 @@ This module simulates the student's daily schedule by calculating the shortest p
 * **Language:** C++
 * **Paradigm:** Object-Oriented Programming (OOP)
 * **Data Structures:**
-    * Custom Template Class (`MyList<T>`) for dynamic arrays.
-    * Structs for `Student` and `Course` data.
+    * Custom Template Class (`Liste<T>`) for dynamic arrays.
+    * Structs for student (`Ogrenci`) and course (`Ders`) data.
     * Adjacency Matrix for Graph representation.
 * **File I/O:** Custom parsing of tab-separated `.txt` files.
 * **Localization:** Supports Turkish character encoding via `setlocale`.
@@ -44,12 +44,14 @@ This module simulates the student's daily schedule by calculating the shortest p
 * `dersler.txt`: Input data containing available courses, credits, and prerequisites.
 * `ogrenciler.txt`: Input data containing student IDs and ECTS limits.
 * `derslikler.txt`: Input data representing the campus map (distance matrix).
+* `proje-raporu.pdf`: Project report (in Turkish).
 
 ## ⚙️ How to Build and Run
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/YSerhatTemel/Course-Registration-System-Cpp.git](https://github.com/YSerhatTemel/Course-Registration-System-Cpp.git)
+    git clone https://github.com/YSerhatTemel/Course-Registration-System-Cpp.git
+    cd Course-Registration-System-Cpp
     ```
 2.  **Compile the code:**
     You can use any standard C++ compiler (GCC, Clang, MSVC).
